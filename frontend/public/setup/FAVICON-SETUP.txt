@@ -1,0 +1,28 @@
+===== SUPER EASY FAVICON SETUP =====
+
+OPTION 1: QUICK ONLINE CONVERTER (RECOMMENDED)
+----------------------------------------------
+1. Go to: https://favicon.io/favicon-converter/
+
+2. Upload your image (any PNG or JPG)
+
+3. Download the package
+
+4. Extract ALL files to the "/public" folder
+
+
+OPTION 2: RENAME YOUR IMAGE
+---------------------------
+1. TAKE YOUR SQUARE IMAGE
+
+2. MAKE COPIES AND RENAME THEM TO:
+   - favicon-16x16.png
+   - favicon-32x32.png
+   - favicon-192x192.png
+   - apple-touch-icon.png
+   - favicon.ico
+
+3. COPY THEM TO: "/public" folder
+
+
+THAT'S IT! YOUR FAVICON WILL SHOW IN THE BROWSER TAB AUTOMATICALLY. 

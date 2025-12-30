@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+venv_310/
+new_venv/
+testenv/
+fresh_venv/
+
+# Node
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+# Next.js build
+frontend/.next/
+frontend/out/
+
+# Env
+.env
+.env.local

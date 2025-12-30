@@ -1,0 +1,30 @@
+===== SUPER EASY LOGO SETUP =====
+
+1. TAKE YOUR LOGO IMAGE 
+
+2. RENAME IT TO:  "logo.png"
+
+3. COPY IT TO:    "/public" folder
+
+THAT'S IT! YOUR LOGO WILL AUTOMATICALLY APPEAR IN THE APP.
+
+===== SPECIAL EFFECTS =====
+
+Your logo now has these special effects:
+
+* GLOWING ANIMATION when switching between light/dark mode
+* Subtle BRIGHTNESS adjustments based on the current theme
+* Smooth transitions between states
+
+These effects make your brand more dynamic and engaging!
+
+===== WANT TO REMOVE "OMNIQUERY" TEXT? =====
+
+Open any file using the Logo component and add: withText={false}
+
+Example:
+<Logo withText={false} />
+
+===== NEED HELP? =====
+
+Contact support or refer to the documentation. 

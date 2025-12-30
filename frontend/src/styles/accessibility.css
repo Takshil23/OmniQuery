@@ -1,0 +1,140 @@
+/* High Contrast Mode */
+.high-contrast {
+  --primary-color: #000000;
+  --secondary-color: #ffffff;
+  --background-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #ff0000;
+  --border-color: #000000;
+  --hover-color: #0000ff;
+  --focus-color: #ff0000;
+  --disabled-color: #808080;
+  --error-color: #ff0000;
+  --success-color: #008000;
+  --warning-color: #ffff00;
+  --info-color: #0000ff;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --overlay-color: rgba(0, 0, 0, 0.8);
+  --card-background: #ffffff;
+  --card-border: 2px solid #000000;
+  --input-background: #ffffff;
+  --input-border: 2px solid #000000;
+  --button-background: #000000;
+  --button-text: #ffffff;
+  --button-border: 2px solid #000000;
+  --link-color: #0000ff;
+  --link-hover: #ff0000;
+  --table-header: #000000;
+  --table-header-text: #ffffff;
+  --table-row-odd: #ffffff;
+  --table-row-even: #f0f0f0;
+  --table-border: 2px solid #000000;
+}
+
+/* Light Mode Colors for OmniGuide */
+.light-mode {
+  --primary-color: #1a73e8;
+  --secondary-color: #5f6368;
+  --background-color: #ffffff;
+  --text-color: #202124;
+  --accent-color: #4285f4;
+  --border-color: #dadce0;
+  --hover-color: #1a73e8;
+  --focus-color: #1a73e8;
+  --disabled-color: #dadce0;
+  --error-color: #d93025;
+  --success-color: #188038;
+  --warning-color: #f29900;
+  --info-color: #1a73e8;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --overlay-color: rgba(0, 0, 0, 0.5);
+  --card-background: #ffffff;
+  --card-border: 1px solid #dadce0;
+  --input-background: #ffffff;
+  --input-border: 1px solid #dadce0;
+  --button-background: #1a73e8;
+  --button-text: #ffffff;
+  --button-border: 1px solid #1a73e8;
+  --link-color: #1a73e8;
+  --link-hover: #1557b0;
+  --table-header: #f8f9fa;
+  --table-header-text: #202124;
+  --table-row-odd: #ffffff;
+  --table-row-even: #f8f9fa;
+  --table-border: 1px solid #dadce0;
+}
+
+/* Ensure high contrast mode overrides light mode */
+.high-contrast.light-mode {
+  --primary-color: #000000 !important;
+  --secondary-color: #ffffff !important;
+  --background-color: #ffffff !important;
+  --text-color: #000000 !important;
+  --accent-color: #ff0000 !important;
+  --border-color: #000000 !important;
+  --hover-color: #0000ff !important;
+  --focus-color: #ff0000 !important;
+  --disabled-color: #808080 !important;
+  --error-color: #ff0000 !important;
+  --success-color: #008000 !important;
+  --warning-color: #ffff00 !important;
+  --info-color: #0000ff !important;
+  --shadow-color: rgba(0, 0, 0, 0.5) !important;
+  --overlay-color: rgba(0, 0, 0, 0.8) !important;
+  --card-background: #ffffff !important;
+  --card-border: 2px solid #000000 !important;
+  --input-background: #ffffff !important;
+  --input-border: 2px solid #000000 !important;
+  --button-background: #000000 !important;
+  --button-text: #ffffff !important;
+  --button-border: 2px solid #000000 !important;
+  --link-color: #0000ff !important;
+  --link-hover: #ff0000 !important;
+  --table-header: #000000 !important;
+  --table-header-text: #ffffff !important;
+  --table-row-odd: #ffffff !important;
+  --table-row-even: #f0f0f0 !important;
+  --table-border: 2px solid #000000 !important;
+}
+
+/* OmniGuide specific text colors */
+.light .omni-guide .text-primary {
+  color: var(--foreground);
+}
+
+.light .omni-guide .text-secondary {
+  color: var(--muted-foreground);
+}
+
+.light .omni-guide .text-muted {
+  color: var(--muted-foreground);
+}
+
+/* Accessibility Focus Styles */
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Screen Reader Only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+} 
